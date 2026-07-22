@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OrdemdeServico.API/OrdemdeServico.API.csproj" />
+  <Project Path="OrdemdeServico.Application/OrdemdeServico.Application.csproj" />
+  <Project Path="OrdemdeServico.Domain/OrdemdeServico.Domain.csproj" />
+  <Project Path="OrdemdeServico.Infrastructure/OrdemdeServico.Infrastructure.csproj" />
+</Solution>
