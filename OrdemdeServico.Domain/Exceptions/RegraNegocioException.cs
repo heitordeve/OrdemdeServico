@@ -4,6 +4,9 @@ using System.Text;
 
 namespace OrdemdeServico.Domain.Exceptions;
 
-internal class RegraNegocioException
+public class RegraNegocioException : Exception
 {
+    public RegraNegocioException(string message) : base(message)
+    {
+    }
 }

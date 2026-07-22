@@ -1,9 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using OrdemdeServico.Domain.Entities;
 
 namespace OrdemdeServico.Domain.Interfaces;
 
-internal interface IOrdemServicoRepository
+public interface IOrdemServicoRepository
 {
+    Task<OrdemServico> ObterPorIdAsync(Guid id);
+    Task<IEnumerable<OrdemServico>> ObterTodosAsync();
+    Task AdicionarAsync(OrdemServico ordemServico);
+    Task AtualizarAsync(OrdemServico ordemServico);
+    Task RemoverAsync(Guid id);
 }

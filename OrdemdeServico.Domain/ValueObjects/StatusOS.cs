@@ -1,9 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace OrdemdeServico.Domain.ValueObjects;
 
-namespace OrdemdeServico.Domain.ValueObjects;
-
-internal class StatusOS
+public enum StatusOS
 {
+    Aberta = 1,
+    EmAndamento = 2,
+    PendentePecas = 3,
+    Concluida = 4,
+    Cancelada = 5
 }
